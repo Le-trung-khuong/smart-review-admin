@@ -1,0 +1,21 @@
+export {
+  collection,
+  doc,
+  addDoc,
+  updateDoc,
+  deleteDoc,
+  getDoc,
+  getDocs,
+  query,
+  where,
+  orderBy,
+  limit,
+  onSnapshot,
+  serverTimestamp,
+  Timestamp,
+  type DocumentSnapshot,
+  type QuerySnapshot,
+  type QueryConstraint,
+  type Unsubscribe,
+} from 'firebase/firestore';
+export { db } from './config';
